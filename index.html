@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yash Ahire — Full-Stack Web Developer</title>
+<meta name="description" content="Portfolio of Yash Ahire, Full-Stack Web Developer specializing in PHP, MySQL, JavaScript and Node.js.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="logo">YA<span class="dot">.</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#about" class="nav-link" data-section="about">About</a>
+    <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+    <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+    <a href="#certifications" class="nav-link" data-section="certifications">Certifications</a>
+    <a href="#education" class="nav-link" data-section="education">Education</a>
+    <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+  </nav>
+  <a href="mailto:yashahire2211@gmail.com" class="nav-cta">Say hello</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <svg viewBox="0 0 800 800" class="hero-grid">
+        <defs>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(242,177,52,0.06)" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect width="800" height="800" fill="url(#grid)"/>
+      </svg>
+    </div>
+
+    <p class="eyebrow reveal">📍 Chhatrapati Sambhajinagar &nbsp;·&nbsp; Available for opportunities</p>
+    <h1 class="hero-title reveal">
+      Yash Ahire
+    </h1>
+    <p class="hero-role reveal">
+      Full-Stack Web Developer &nbsp;—&nbsp; <span id="typedRole"></span><span class="type-cursor">|</span>
+    </p>
+    <p class="hero-desc reveal">
+      Computer Science student building responsive web applications with
+      PHP, MySQL, JavaScript and Node.js — currently sharpening skills
+      in modern full-stack workflows and AI-assisted development.
+    </p>
+    <div class="hero-actions reveal">
+      <a href="#projects" class="btn btn-primary">View Projects</a>
+      <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+    </div>
+
+    <div class="hero-socials reveal">
+      <a href="https://github.com/yash-2211" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <span class="sep">/</span>
+      <a href="https://linkedin.com/in/yash-ahire-ab428b327" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+      <span class="sep">/</span>
+      <a href="mailto:yashahire2211@gmail.com" aria-label="Email">Email</a>
+      <span class="sep">/</span>
+      <a href="tel:+919370790080" aria-label="Phone">+91 9370790080</a>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-head reveal">
+      <span class="kicker">01 — About</span>
+      <h2>A builder who likes shipping things end to end</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text reveal">
+        Hello! I'm Yash Ahire, a Computer Science student with hands-on experience in
+        full-stack web development using PHP, MySQL, HTML, CSS, JavaScript and Node.js.
+        I'm passionate about building responsive web applications and eager to contribute
+        to software development teams while continuously learning modern technologies —
+        recently that's meant exploring generative AI tools and applying them to real
+        data-analytics workflows.
+      </p>
+      <div class="about-facts reveal">
+        <div class="fact">
+          <span class="fact-label">Location</span>
+          <span class="fact-value">Chhatrapati Sambhajinagar, India</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Focus</span>
+          <span class="fact-value">Full-Stack Web Development</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Languages spoken</span>
+          <span class="fact-value">English, Hindi, Marathi</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Currently</span>
+          <span class="fact-value">BCS student, Deogiri Institute</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="softskills reveal">
+      <span class="soft-tag">Problem Solving</span>
+      <span class="soft-tag">Teamwork</span>
+      <span class="soft-tag">Communication</span>
+      <span class="soft-tag">Adaptability</span>
+    </div>
+  </section>
+
+  <!-- STACK / SKILLS -->
+  <section class="section section-alt" id="stack">
+    <div class="section-head reveal">
+      <span class="kicker">02 — Stack</span>
+      <h2>The layers I build with</h2>
+    </div>
+
+    <div class="tower reveal" id="tower">
+      <div class="tower-layer" data-layer="frontend">
+        <div class="layer-face">
+          <span class="layer-name">Frontend</span>
+          <span class="layer-items">HTML · CSS · JavaScript</span>
+        </div>
+      </div>
+      <div class="tower-layer" data-layer="backend">
+        <div class="layer-face">
+          <span class="layer-name">Backend</span>
+          <span class="layer-items">PHP · Node.js</span>
+        </div>
+      </div>
+      <div class="tower-layer" data-layer="database">
+        <div class="layer-face">
+          <span class="layer-name">Database</span>
+          <span class="layer-items">MySQL</span>
+        </div>
+      </div>
+      <div class="tower-layer" data-layer="languages">
+        <div class="layer-face">
+          <span class="layer-name">Languages</span>
+          <span class="layer-items">C++ · Python · JavaScript · PHP</span>
+        </div>
+      </div>
+      <div class="tower-layer" data-layer="tools">
+        <div class="layer-face">
+          <span class="layer-name">Tools</span>
+          <span class="layer-items">Git · GitHub · VS Code · XAMPP · MS Office</span>
+        </div>
+      </div>
+    </div>
+    <p class="tower-hint reveal">Hover a layer to see it lift.</p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-head reveal">
+      <span class="kicker">03 — Projects</span>
+      <h2>Things I've built</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <div class="project-top">
+          <span class="project-index">01</span>
+          <div class="project-tags">
+            <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <h3>E-Agri Portal</h3>
+        <p>
+          A web-based agriculture portal that allows farmers to list and manage their
+          products while enabling buyers to browse and purchase them through a simple,
+          user-friendly interface.
+        </p>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-top">
+          <span class="project-index">02</span>
+          <div class="project-tags">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+        </div>
+        <h3>Personal Portfolio</h3>
+        <p>
+          A responsive personal portfolio website built to showcase profile, technical
+          skills, projects and contact information with a clean, user-friendly interface —
+          the very site you're looking at.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section section-alt" id="certifications">
+    <div class="section-head reveal">
+      <span class="kicker">04 — Certifications</span>
+      <h2>Courses &amp; simulations completed</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Jul 2026</span>
+          <h4>Data Analytics Job Simulation</h4>
+          <span class="tl-issuer">Deloitte · via Forage</span>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Nov 2025</span>
+          <h4>Introduction to Generative AI</h4>
+          <span class="tl-issuer">upGrad</span>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Nov 2025</span>
+          <h4>Introduction to HTML</h4>
+          <span class="tl-issuer">Simplilearn</span>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Aug 2025</span>
+          <h4>GenAI Powered Data Analytics Job Simulation</h4>
+          <span class="tl-issuer">Tata · via Forage</span>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <span class="tl-date">Jun 2025</span>
+          <h4>Introduction to MongoDB (For Students)</h4>
+          <span class="tl-issuer">MongoDB, Inc</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="section-head reveal">
+      <span class="kicker">05 — Education</span>
+      <h2>Where I've studied</h2>
+    </div>
+
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <span class="edu-when">Jun 2024 — Current</span>
+        <h3>Bachelor of Computer Science (BCS)</h3>
+        <span class="edu-school">Deogiri Institute Of Technology And Management Studies, Chhatrapati Sambhajinagar</span>
+      </div>
+      <div class="edu-card reveal">
+        <span class="edu-when">2023 — 2024 · 68.67%</span>
+        <h3>Higher Secondary Certificate (12th, Science)</h3>
+        <span class="edu-school">Jay Balaji Higher Education Ashram Shala, Kannad</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-head reveal">
+      <span class="kicker">06 — Contact</span>
+      <h2>Let's build something together</h2>
+    </div>
+    <p class="contact-lead reveal">
+      Open to internships, junior developer roles, and collaborative projects.
+      The fastest way to reach me is email or a direct call.
+    </p>
+
+    <div class="contact-grid reveal">
+      <a class="contact-card" href="mailto:yashahire2211@gmail.com">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">yashahire2211@gmail.com</span>
+      </a>
+
+      <a href="mailto:chavanaditya444@gmail.com" class="btn btn-primary">chavanaditya444@gmail.com</a>
+
+      
+      <a class="contact-card" href="tel:+919370790080">
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">+91 9370790080</span>
+      </a>
+      <a class="contact-card" href="https://linkedin.com/in/yash-ahire-ab428b327" target="_blank" rel="noopener">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">yash-ahire-ab428b327</span>
+      </a>
+      <a class="contact-card" href="https://github.com/yash-2211" target="_blank" rel="noopener">
+        <span class="contact-label">GitHub</span>
+        <span class="contact-value">yash-2211</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="year"></span> Yash Ahire</span>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑ Top</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
